@@ -1,0 +1,16 @@
+{
+  "name": "voice-memo-studio",
+  "version": "1.0.0",
+  "description": "Voice recorder and playback studio web app with interactive waveform progress bar",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "voice-recorder",
+    "waveform",
+    "audio-player",
+    "web-audio-api"
+  ]
+}
